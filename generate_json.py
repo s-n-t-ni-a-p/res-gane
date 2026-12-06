@@ -3,7 +3,7 @@ import json
 import subprocess
 import time
 
-base_raw_url = "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-rk/main/"
+base_raw_url = "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-hanu/main/"
 
 # YAHAN SE 'O': 'Others' HATA DIYA GAYA HAI
 folders = {
