@@ -132,7 +132,7 @@
   {
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-rk/main/R/7.jpg",
     "category": "Radha",
-    "isNew": "true"
+    "isNew": "false"
   },
   {
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-rk/main/R/6.jpg",
@@ -163,6 +163,11 @@
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-rk/main/R/1.jpg",
     "category": "Radha",
     "isNew": "false"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-rk/main/K/22.jpg",
+    "category": "Krishna",
+    "isNew": "true"
   },
   {
     "url": "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-rk/main/K/21.jpg",
