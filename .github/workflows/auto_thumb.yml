@@ -8,11 +8,11 @@ on:
     branches:
       - main
     paths:
-      - 'S/**'
-      - 'RK/**'
+      - 'H/**'
+      # - 'RK/**'
       # YAHAN SE '- 'O/**'' HATA DIYA GAYA HAI
-      - 'R/**'
-      - 'K/**'
+      # - 'R/**'
+      # - 'K/**'
   workflow_dispatch:
 
 jobs:
