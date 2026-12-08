@@ -3,11 +3,11 @@ import json
 import subprocess
 import time
 
-base_raw_url = "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-hanu/main/"
+base_raw_url = "https://raw.githubusercontent.com/s-n-t-ni-a-p/res-khatu/main/"
 
 # YAHAN SE 'O': 'Others' HATA DIYA GAYA HAI
 folders = {
-    "H": "Hanuman"
+    "K": "Khatu Shyam"
     
 }
 
